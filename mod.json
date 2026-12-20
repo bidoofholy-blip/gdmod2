@@ -1,0 +1,63 @@
+{
+	"geode": "v5.0.0",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "yoski.toolkit",
+	"name": "Yoski's Toolkit",
+	"version": "v1.0.0",
+	"developer": "Yoski",
+	"description": "Start pos switcher, noclip, and infinite keys and orbs.",
+	"settings": {
+		"startpos-title": {
+			"type": "title",
+			"name": "Start Pos Switcher"
+		},
+		"startpos-prev": {
+			"type": "keybind",
+			"name": "Previous Start Pos",
+			"description": "Switch to the previous start pos in the level.",
+			"default": "Q"
+		},
+		"startpos-next": {
+			"type": "keybind",
+			"name": "Next Start Pos",
+			"description": "Switch to the next start pos in the level.",
+			"default": "E"
+		},
+		"noclip-title": {
+			"type": "title",
+			"name": "Noclip"
+		},
+		"noclip": {
+			"type": "bool",
+			"name": "Noclip",
+			"description": "You don't die from obstacles. Any run where noclip saved you will NOT be saved as a completion.",
+			"default": false
+		},
+		"currency-title": {
+			"type": "title",
+			"name": "Currency"
+		},
+		"infinite-keys": {
+			"type": "bool",
+			"name": "Infinite Keys",
+			"description": "Keeps your keys topped up to the amount below.",
+			"default": false
+		},
+		"infinite-orbs": {
+			"type": "bool",
+			"name": "Infinite Orbs",
+			"description": "Keeps your mana orbs topped up to the amount below.",
+			"default": false
+		},
+		"currency-amount": {
+			"type": "int",
+			"name": "Amount",
+			"description": "What keys and orbs get topped up to.",
+			"default": 99999,
+			"min": 1,
+			"max": 999999
+		}
+	}
+}
